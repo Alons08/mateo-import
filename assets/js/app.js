@@ -465,8 +465,9 @@
     const resultsCount = document.getElementById('catalogResultsCount');
 
     const urlParams = new URLSearchParams(window.location.search);
-    const initialCat = (urlParams.get('categoria') || 'todos').toLowerCase();
-    const validCats = ['todos', 'dijes', 'aretes', 'aretes-modelo', 'pulseras'];
+    const rawCat = (urlParams.get('categoria') || 'todos').toLowerCase();
+    const initialCat = rawCat === 'aretes-modelo' ? 'aretes-tendencia' : rawCat;
+    const validCats = ['todos', 'dijes', 'aretes', 'aretes-tendencia', 'pulseras'];
 
     let activeCategory = validCats.includes(initialCat) ? initialCat : 'todos';
     let searchQuery = '';

@@ -1235,932 +1235,932 @@ window.MATEO_PRODUCTS = [
   {
     "id": "arete-modelo-aros-plateados-de-20-mm",
     "name": "Aros Plateados de 20 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aro plateado de 20 mm - 5.50.jpg"
+    "image": "assets/img/aretes tendencia/Aro plateado de 20 mm - 5.50.jpg"
   },
   {
     "id": "arete-modelo-aros-plateados-de-25-mm",
     "name": "Aros Plateados de 25 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aro plateado de 25 mm - 6.0.jpg"
+    "image": "assets/img/aretes tendencia/Aro plateado de 25 mm - 6.0.jpg"
   },
   {
     "id": "arete-modelo-aros-plateados-de-35-mm",
     "name": "Aros Plateados de 35 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 7.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aro plateado de 35mm - 7.80.jpg"
+    "image": "assets/img/aretes tendencia/Aro plateado de 35mm - 7.80.jpg"
   },
   {
     "id": "arete-modelo-aros-plateados-de-40-mm",
     "name": "Aros Plateados de 40 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 8.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aro plateado de 40 mm - 8.60.jpg"
+    "image": "assets/img/aretes tendencia/Aro plateado de 40 mm - 8.60.jpg"
   },
   {
     "id": "arete-modelo-aros-plateados-de-45-mm",
     "name": "Aros Plateados de 45 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aro plateado de 45 mm - 9.60.jpg"
+    "image": "assets/img/aretes tendencia/Aro plateado de 45 mm - 9.60.jpg"
   },
   {
     "id": "arete-modelo-aros-plateados-de-50-mm",
     "name": "Aros Plateados de 50 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 10.7,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aro plateado de 50 mm - 10.70.jpg"
+    "image": "assets/img/aretes tendencia/Aro plateado de 50 mm - 10.70.jpg"
   },
   {
     "id": "arete-modelo-aros-dorados-de-35-mm-14k",
     "name": "Aros Dorados de 35 mm 14k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 7.8,
     "tag": "Más vendido",
     "featured": true,
-    "image": "assets/img/aretes modelo/Aros dorados de 35 mm 14k - 7.80.jpg"
+    "image": "assets/img/aretes tendencia/Aros dorados de 35 mm 14k - 7.80.jpg"
   },
   {
     "id": "arete-modelo-aros-dorados-minimalistas-18k",
     "name": "Aros Dorados Minimalistas 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Aros dorados minimalista 18k - 4.20.jpg"
+    "image": "assets/img/aretes tendencia/Aros dorados minimalista 18k - 4.20.jpg"
   },
   {
     "id": "arete-modelo-elegancia-dorada-18k",
     "name": "Elegancia Dorada 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia dorada 18k- 4.80.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia dorada 18k- 4.80.jpg"
   },
   {
     "id": "arete-modelo-elegancia-dorada-con-aros-de-25-mm-18k",
     "name": "Elegancia Dorada con Aros de 25 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia dorada con aros de 25 mm 18k - 6.20.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia dorada con aros de 25 mm 18k - 6.20.jpg"
   },
   {
     "id": "arete-modelo-elegancia-dorada-con-aros-de-30-mm-18k",
     "name": "Elegancia Dorada con Aros de 30 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 7.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia dorada con aros de 30 mm 18k- 7.60.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia dorada con aros de 30 mm 18k- 7.60.jpg"
   },
   {
     "id": "arete-modelo-elegancia-dorada-con-aros-de-40-mm-18k",
     "name": "Elegancia Dorada con Aros de 40 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 8.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia dorada con aros de 40 mm 18k - 8.60.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia dorada con aros de 40 mm 18k - 8.60.jpg"
   },
   {
     "id": "arete-modelo-elegancia-dorada-con-aros-de-55-mm-18k",
     "name": "Elegancia Dorada con Aros de 55 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 11.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia dorada con aros de 55 mm 18k - 11.60.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia dorada con aros de 55 mm 18k - 11.60.jpg"
   },
   {
     "id": "arete-modelo-elegancia-dorada-con-perlas-18k",
     "name": "Elegancia Dorada con Perlas 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.6,
     "tag": "Más vendido",
     "featured": true,
-    "image": "assets/img/aretes modelo/Elegancia dorada con perlas 18k - 9.60.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia dorada con perlas 18k - 9.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perlas-amarillo-bebe-6-mm",
     "name": "Pendientes de Perlas Amarillo Bebé 6 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.1,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perlas-amarillo-bebe-10-mm",
     "name": "Pendientes de Perlas Amarillo Bebé 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg"
   },
   {
     "id": "arete-modelo-elegancia-en-rojo-y-oro",
     "name": "Elegancia en Rojo y Oro",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia en rojo y oro - 3.60.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia en rojo y oro - 3.60.jpg"
   },
   {
     "id": "arete-modelo-elegancia-floral-en-plata-y-esmalte",
     "name": "Elegancia Floral en Plata y Esmalte",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 10.8,
     "tag": "Nuevo",
     "featured": true,
-    "image": "assets/img/aretes modelo/Elegancia floral en plata y esmalte - 10.80.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia floral en plata y esmalte - 10.80.jpg"
   },
   {
     "id": "arete-modelo-elegancia-minimalista-con-pendientes-de-bola-plateados-3-mm",
     "name": "Elegancia Minimalista con Pendientes de Bola Plateados 3 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2.4,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia minimalista con pendientes de bola plateados 3 mm - 2.40.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia minimalista con pendientes de bola plateados 3 mm - 2.40.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-elegancia-7-mm",
     "name": "Pendientes de Perla Elegancia 7 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-elegancia-10-mm",
     "name": "Pendientes de Perla Elegancia 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg"
+    "image": "assets/img/aretes tendencia/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-circulares-con-zirconio-de-oro-rosa-18k",
     "name": "Pendientes Circulares con Zirconio de Oro Rosa 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente circular con zirconio de oro rosa 18K- 3.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente circular con zirconio de oro rosa 18K- 3.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-con-piedra-zirconio-dorado",
     "name": "Pendientes con Piedra Zirconio Dorado",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente con piedra zirconio dorado - 2.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente con piedra zirconio dorado - 2.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-6-mm-18k",
     "name": "Pendientes de 6 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de 6 mm 18K - 3.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de 6 mm 18K - 3.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-diamante-de-6-mm",
     "name": "Pendientes de Diamante de 6 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de diamante de 6 mm - 2.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de diamante de 6 mm - 2.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-gato-con-lazo-rojo-18k",
     "name": "Pendientes de Gato con Lazo Rojo 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.5,
     "tag": "Nuevo",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendiente de gato con lazo rojo 18k - 5.50.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de gato con lazo rojo 18k - 5.50.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-hojas-de-plata",
     "name": "Pendientes de Hojas de Plata",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de hojas de plata en primer plano - 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de hojas de plata en primer plano - 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-lazo-dorado-con-zafiro-azul-18k",
     "name": "Pendientes de Lazo Dorado con Zafiro Azul 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.2,
     "tag": "Destacado",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendiente de lazo dorado con zafiro azul 18k - 5.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de lazo dorado con zafiro azul 18k - 5.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-nudo-de-10-mm",
     "name": "Pendientes de Nudo de 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de nudo de 10 mm - 5.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de nudo de 10 mm - 5.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-nudo-dorado-18k",
     "name": "Pendientes de Nudo Dorado 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de nudo dorado 18k- 5.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de nudo dorado 18k- 5.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-y-cristal-de-20-mm",
     "name": "Pendientes de Perla y Cristal de 20 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 8.8,
     "tag": "Más vendido",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendiente de perla y cristal de 20 mm - 8.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de perla y cristal de 20 mm - 8.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-plata-de-30-mm",
     "name": "Pendientes de Plata de 30 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 7.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de plata con detalle de 30 mm - 7.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de plata con detalle de 30 mm - 7.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-plata-de-12-mm",
     "name": "Pendientes de Plata de 12 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 7.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente de plata de 12 mm - 7.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente de plata de 12 mm - 7.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-de-8-mm-18k",
     "name": "Pendientes Dorados de 8 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente dorado con detalle de 8 mm 18k - 4.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente dorado con detalle de 8 mm 18k - 4.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-de-lujo-18k",
     "name": "Pendientes Dorados de Lujo 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": "Destacado",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendiente dorado de lujo con detalle ampliado 18k - 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente dorado de lujo con detalle ampliado 18k - 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-lenteja-11-mm-18k",
     "name": "Pendientes Dorados Lenteja 11 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 7.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente dorados lenteja 11mm 18k - 7.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente dorados lenteja 11mm 18k - 7.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-multicolor-plateados",
     "name": "Pendientes Multicolor Plateados",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente multicolor plateado- 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente multicolor plateado- 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-negros-de-oro-4-mm",
     "name": "Pendientes Negros de Oro 4 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2.5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente negro de oro con detalle 4 mm - 2.50.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente negro de oro con detalle 4 mm - 2.50.jpg"
   },
   {
     "id": "arete-modelo-pendientes-rojos-brillantes-de-10-mm",
     "name": "Pendientes Rojos Brillantes de 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente rojo brillante y detalle de 10 mm - 5.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente rojo brillante y detalle de 10 mm - 5.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-rojos",
     "name": "Pendientes Rojos",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente rojo con detalle de joyería  - 5.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente rojo con detalle de joyería  - 5.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-rosa-bebe",
     "name": "Pendientes Rosa Bebé",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente rosa bebé con detalle de joyería - 5.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente rosa bebé con detalle de joyería - 5.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-rubi",
     "name": "Pendientes Rubí",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente Rubí - 2.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente Rubí - 2.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-triangulares-de-plata-de-6-mm",
     "name": "Pendientes Triangulares de Plata de 6 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendiente triangular de plata de 6 mm - 3.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendiente triangular de plata de 6 mm - 3.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-con-rubi-y-zirconio-de-8-mm-18k",
     "name": "Pendientes con Rubí y Zirconio de 8 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes con rubí y zirconio de 8 mm 18k - 3.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes con rubí y zirconio de 8 mm 18k - 3.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-bicolor",
     "name": "Pendientes de Aro Bicolor",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro bicolor en primer plano - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro bicolor en primer plano - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro",
     "name": "Pendientes de Aro",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro con detalle de medidas - 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro con detalle de medidas - 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-dorados-con-bolita-18k",
     "name": "Pendientes de Aro Dorados con Bolita 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro dorados con bolita 18k - 5.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro dorados con bolita 18k - 5.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-dorados-con-corazones-18k",
     "name": "Pendientes de Aro Dorados con Corazones 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": "Más vendido",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendientes de aro dorados con corazones 18k - 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro dorados con corazones 18k - 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-dorados-de-30-mm-14k",
     "name": "Pendientes de Aro Dorados de 30 mm 14k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 10,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro dorados con detalle de 30 mm 14k - 10.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro dorados con detalle de 30 mm 14k - 10.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-dorados-con-esfera-colgante",
     "name": "Pendientes de Aro Dorados con Esfera Colgante",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro dorados con esfera colgante - 4.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro dorados con esfera colgante - 4.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-dorados-lujo-18k",
     "name": "Pendientes de Aro Dorados Lujo 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro dorados lujo 18k- 9.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro dorados lujo 18k- 9.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-dorados-rugosos-18k",
     "name": "Pendientes de Aro Dorados Rugosos 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro dorados rugoso 18k- 9.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro dorados rugoso 18k- 9.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-plateados-minimalistas",
     "name": "Pendientes de Aro Plateados Minimalistas",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro plateado minimalista- 4.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro plateado minimalista- 4.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-plateados-de-7-mm",
     "name": "Pendientes de Aro Plateados de 7 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro plateados con detalle de 7 mm - 5.0.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro plateados con detalle de 7 mm - 5.0.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-plateados",
     "name": "Pendientes de Aro Plateados",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro plateados en primer plano - 9.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro plateados en primer plano - 9.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-aro-plateados-4-20",
     "name": "Pendientes de Aro Plateados",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de aro plateados_ elegancia en detalle - 4.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de aro plateados_ elegancia en detalle - 4.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-buhos-dorados",
     "name": "Pendientes de Búhos Dorados",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de buhos dorados 5.50.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de buhos dorados 5.50.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-cereza-dorados-de-10-mm",
     "name": "Pendientes de Cereza Dorados de 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de cereza dorados de 10 mm - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de cereza dorados de 10 mm - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-4-mm",
     "name": "Pendientes de Corazón 4 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2.4,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón 4 mm - 2.40.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón 4 mm - 2.40.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-7-mm",
     "name": "Pendientes de Corazón 7 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón 7 mm - 3.0.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón 7 mm - 3.0.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-dorado-6-mm-18k",
     "name": "Pendientes de Corazón Dorado 6 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón dorado 6mm 18k - 3.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón dorado 6mm 18k - 3.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-dorado-de-10-mm-18k",
     "name": "Pendientes de Corazón Dorado de 10 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón dorado de 10 mm 18k - 4.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón dorado de 10 mm 18k - 4.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-dorado-de-7-mm-18k",
     "name": "Pendientes de Corazón Dorado de 7 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón dorado de 7 mm 18k - 4.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón dorado de 7 mm 18k - 4.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-dorado-de-8-mm-14k",
     "name": "Pendientes de Corazón Dorado de 8 mm 14k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de Corazón Dorado de 8 mm 14k - 3.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de Corazón Dorado de 8 mm 14k - 3.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-dorados-18k",
     "name": "Pendientes de Corazón Dorados 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón dorados 18k - 4.50.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón dorados 18k - 4.50.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-corazon-en-plata-de-10-mm",
     "name": "Pendientes de Corazón en Plata de 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de corazón en plata de 10 mm - 4.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de corazón en plata de 10 mm - 4.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-diamante-de-4-mm",
     "name": "Pendientes de Diamante de 4 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 2.5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de diamante de 4 mm - 2.50.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de diamante de 4 mm - 2.50.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-lazo-en-oro-18k",
     "name": "Pendientes de Lazo en Oro 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de lazo en oro 18k - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de lazo en oro 18k - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-mariquita-dorados",
     "name": "Pendientes de Mariquita Dorados",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de mariquita dorados con medidas - 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de mariquita dorados con medidas - 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-granate-10-mm",
     "name": "Pendientes de Perla Granate 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de perla granate 10 mm - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de perla granate 10 mm - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-granate-6-mm",
     "name": "Pendientes de Perla Granate 6 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.1,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de perla granate 6 mm - 4.10.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de perla granate 6 mm - 4.10.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-lavanda-10-mm",
     "name": "Pendientes de Perla Lavanda 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de perla lavanda 10 mm - 6.80 -.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de perla lavanda 10 mm - 6.80 -.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-verde-bebe-de-6-mm",
     "name": "Pendientes de Perla Verde Bebé de 6 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.1,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de perla verde bebe de 6 mm - 4.10.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de perla verde bebe de 6 mm - 4.10.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perlas",
     "name": "Pendientes de Perlas",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de perlas con detalle ampliado - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de perlas con detalle ampliado - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-plata-con-flor-y-perla-20-mm",
     "name": "Pendientes de Plata con Flor y Perla 20 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 8.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de plata con flor y perla - 20mm - 8.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de plata con flor y perla - 20mm - 8.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-plata-cuadrados",
     "name": "Pendientes de Plata Cuadrados",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de plata cuadrado - 3.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de plata cuadrado - 3.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-rubi-de-5-mm",
     "name": "Pendientes de Rubí de 5 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes de rubí de 5 mm - 3.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes de rubí de 5 mm - 3.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-colgantes-18k",
     "name": "Pendientes Dorados Colgantes 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes dorados  colgantes 18k- 6.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes dorados  colgantes 18k- 6.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-7-mm-18k",
     "name": "Pendientes Dorados 7 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.4,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes Dorados 7mm 18k - 5.40.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes Dorados 7mm 18k - 5.40.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-colgantes-14k",
     "name": "Pendientes Dorados Colgantes 14k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes dorados colgantes 14k - 6.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes dorados colgantes 14k - 6.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-cuadrados-18k",
     "name": "Pendientes Dorados Cuadrados 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes dorados cuadrados 18k - 3.00.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes dorados cuadrados 18k - 3.00.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-de-nudo-18k",
     "name": "Pendientes Dorados de Nudo 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes dorados de nudo 18k - 6.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes dorados de nudo 18k - 6.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-de-nudo-1-mm-18k",
     "name": "Pendientes Dorados de Nudo 1 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes dorados de nudo 1mm 18k - 6.60.jpeg"
+    "image": "assets/img/aretes tendencia/Pendientes dorados de nudo 1mm 18k - 6.60.jpeg"
   },
   {
     "id": "arete-modelo-pendientes-dorados-flor-de-9-mm-18k",
     "name": "Pendientes Dorados Flor de 9 mm 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes dorados flor de 9 mm 18k - 3.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes dorados flor de 9 mm 18k - 3.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-estrella-18k",
     "name": "Pendientes Estrella 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.2,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes estrella 18k - 3.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes estrella 18k - 3.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-florales-de-lujo-con-diamantes-18k",
     "name": "Pendientes Florales de Lujo con Diamantes 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.2,
     "tag": "Destacado",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendientes florales de lujo con diamantes 18k- 9.20.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes florales de lujo con diamantes 18k- 9.20.jpg"
   },
   {
     "id": "arete-modelo-pendientes-gotas-dorados-18k",
     "name": "Pendientes Gotas Dorados 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes Gotas dorados 18k- 4.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes Gotas dorados 18k- 4.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-hamsa-b-18k",
     "name": "Pendientes Hamsa B 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 9.8,
     "tag": "Nuevo",
     "featured": true,
-    "image": "assets/img/aretes modelo/Pendientes Hamsa B 18k- 9.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes Hamsa B 18k- 9.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-nacarados-celeste-bebe-10-mm",
     "name": "Pendientes Nacarados Celeste Bebé 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes nacarados celeste bebe 10 mm - 6.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes nacarados celeste bebe 10 mm - 6.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-nacarados-celeste-bebe-de-8-mm",
     "name": "Pendientes Nacarados Celeste Bebé de 8 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 4.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes nacarados celeste bebe de 8m - 4.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes nacarados celeste bebe de 8m - 4.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-plateados-colgantes",
     "name": "Pendientes Plateados Colgantes",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 6.6,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes plateados colgantes- 6.60.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes plateados colgantes- 6.60.jpg"
   },
   {
     "id": "arete-modelo-pendientes-turquesa-de-10-mm",
     "name": "Pendientes Turquesa de 10 mm",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 5.8,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Pendientes turquesa de 10 mm - 5.80.jpg"
+    "image": "assets/img/aretes tendencia/Pendientes turquesa de 10 mm - 5.80.jpg"
   },
   {
     "id": "arete-modelo-pendientes-de-perla-blanca-con-dorado-18k",
     "name": "Pendientes de Perla Blanca con Dorado 18k",
-    "category": "aretes-modelo",
-    "categoryLabel": "Aretes Modelo",
+    "category": "aretes-tendencia",
+    "categoryLabel": "Aretes Tendencia",
     "price": 3.5,
     "tag": null,
     "featured": false,
-    "image": "assets/img/aretes modelo/Perla blanca con dorado 18k - 3.50.jpg"
+    "image": "assets/img/aretes tendencia/Perla blanca con dorado 18k - 3.50.jpg"
   },
   {
     "id": "pulsera-collar-45-cm",

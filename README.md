@@ -1,6 +1,6 @@
 # Mateo Import. — Sitio Web
 
-Tienda web responsiva para **Mateo Import.** (**Dijes**, **Aretes**, **Aretes Modelo** y **Pulseras**) con carrito de compras persistente, envío directo de pedidos por WhatsApp al **+51 931 088 900**, tiendas físicas en Cercado de Lima y envíos a todo el Perú.
+Tienda web responsiva para **Mateo Import.** (**Dijes**, **Aretes**, **Aretes Tendencia** y **Pulseras**) con carrito de compras persistente, envío directo de pedidos por WhatsApp al **+51 931 088 900**, tiendas físicas en Cercado de Lima y envíos a todo el Perú.
 
 ## Tiendas Físicas y Envíos
 - **Galería Cusco:** Jr. Cusco 716, Tienda 216 y Tienda 225 — Cercado de Lima.
@@ -9,7 +9,7 @@ Tienda web responsiva para **Mateo Import.** (**Dijes**, **Aretes**, **Aretes Mo
 
 ## Páginas incluidas
 - `index.html`: Página principal (hero editorial, 4 categorías, productos destacados, tiendas físicas y propuesta de valor).
-- `catalogo.html`: Catálogo interactivo con filtros (`Todos`, `Dijes`, `Aretes`, `Aretes Modelo`, `Pulseras`), búsqueda por nombre, ordenamiento, vista rápida y selector de cantidad.
+- `catalogo.html`: Catálogo interactivo con filtros (`Todos`, `Dijes`, `Aretes`, `Aretes Tendencia`, `Pulseras`), búsqueda por nombre, ordenamiento, vista rápida y selector de cantidad.
 - `nosotros.html`: Historia de la marca, sedes físicas y guía de compra en 3 pasos.
 - `politicas.html`: Términos y condiciones, tiendas físicas y envíos, cambios, cuidado de accesorios y privacidad.
 
@@ -26,7 +26,7 @@ Edita el archivo `assets/js/products.js`:
 |---|---|---:|---:|---|
 | **Dijes** | `dijes` | 84 | 10 | Cargada con fotos reales |
 | **Aretes** | `aretes` | 38 | 10 | Cargada con fotos reales |
-| **Aretes Modelo** | `aretes-modelo` | 93 | 10 | Cargada con fotos reales |
+| **Aretes Tendencia** | `aretes-tendencia` | 93 | 10 | Cargada con fotos reales |
 | **Pulseras** | `pulseras` | 72 | 10 | Cargada con fotos reales |
 | **TOTAL** | — | **287** | **40** | — |
 
@@ -40,8 +40,8 @@ Estos productos provienen de una sola fotografía cuyo archivo original incluía
 
 | Categoría | Productos (Medida y Precio) | Imagen compartida |
 |---|---|---|
-| Aretes Modelo | Pendientes de Perlas Amarillo Bebé 6 mm (S/ 4.10) / Pendientes de Perlas Amarillo Bebé 10 mm (S/ 6.80) | `assets/img/aretes modelo/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg` |
-| Aretes Modelo | Pendientes de Perla Elegancia 7 mm (S/ 3.60) / Pendientes de Perla Elegancia 10 mm (S/ 5.80) | `assets/img/aretes modelo/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg` |
+| Aretes Tendencia | Pendientes de Perlas Amarillo Bebé 6 mm (S/ 4.10) / Pendientes de Perlas Amarillo Bebé 10 mm (S/ 6.80) | `assets/img/aretes tendencia/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg` |
+| Aretes Tendencia | Pendientes de Perla Elegancia 7 mm (S/ 3.60) / Pendientes de Perla Elegancia 10 mm (S/ 5.80) | `assets/img/aretes tendencia/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg` |
 
 ### 2. Todos los modelos repetitivos con medidas distintas (29 modelos / 75 productos)
 
@@ -57,19 +57,19 @@ Estos productos provienen de una sola fotografía cuyo archivo original incluía
 | 8 | Aretes | argolla dorada | Argolla Dorada 10 mm (S/ 4.80)<br>Argolla Dorada 15 mm (S/ 4.80)<br>Argolla Dorada 8 mm (S/ 4.20) | No (foto individual) |
 | 9 | Aretes | bola dorada | Bola Dorada 2 mm (S/ 2.00)<br>Bola Dorada 10 mm (S/ 3.20)<br>Bola Dorada 10 mm (S/ 6.60) | No (foto individual) |
 | 10 | Aretes | diamante con dorado | Diamante con Dorado (S/ 3.40)<br>Diamante con Dorado 3 mm (S/ 2.40) | No (foto individual) |
-| 11 | Aretes Modelo | aros plateados | Aros Plateados de 20 mm (S/ 5.50)<br>Aros Plateados de 25 mm (S/ 6.00)<br>Aros Plateados de 35 mm (S/ 7.80)<br>Aros Plateados de 40 mm (S/ 8.60)<br>Aros Plateados de 45 mm (S/ 9.60)<br>Aros Plateados de 50 mm (S/ 10.70) | No (foto individual) |
-| 12 | Aretes Modelo | elegancia dorada con aros 18k | Elegancia Dorada con Aros de 25 mm 18k (S/ 6.20)<br>Elegancia Dorada con Aros de 30 mm 18k (S/ 7.60)<br>Elegancia Dorada con Aros de 40 mm 18k (S/ 8.60)<br>Elegancia Dorada con Aros de 55 mm 18k (S/ 11.60) | No (foto individual) |
-| 13 | Aretes Modelo | pendientes de perlas amarillo bebé | Pendientes de Perlas Amarillo Bebé 6 mm (S/ 4.10)<br>Pendientes de Perlas Amarillo Bebé 10 mm (S/ 6.80) | **Sí (comparten foto)** |
-| 14 | Aretes Modelo | pendientes de perla elegancia | Pendientes de Perla Elegancia 7 mm (S/ 3.60)<br>Pendientes de Perla Elegancia 10 mm (S/ 5.80) | **Sí (comparten foto)** |
-| 15 | Aretes Modelo | pendientes de diamante | Pendientes de Diamante de 6 mm (S/ 2.80)<br>Pendientes de Diamante de 4 mm (S/ 2.50) | No (foto individual) |
-| 16 | Aretes Modelo | pendientes de plata | Pendientes de Plata de 30 mm (S/ 7.60)<br>Pendientes de Plata de 12 mm (S/ 7.20) | No (foto individual) |
-| 17 | Aretes Modelo | pendientes dorados 18k | Pendientes Dorados de 8 mm 18k (S/ 4.20)<br>Pendientes Dorados 7 mm 18k (S/ 5.40) | No (foto individual) |
-| 18 | Aretes Modelo | pendientes de aro plateados | Pendientes de Aro Plateados de 7 mm (S/ 5.00)<br>Pendientes de Aro Plateados (S/ 9.60)<br>Pendientes de Aro Plateados (S/ 4.20) | No (foto individual) |
-| 19 | Aretes Modelo | pendientes de corazón | Pendientes de Corazón 4 mm (S/ 2.40)<br>Pendientes de Corazón 7 mm (S/ 3.00) | No (foto individual) |
-| 20 | Aretes Modelo | pendientes de corazón dorado 18k | Pendientes de Corazón Dorado 6 mm 18k (S/ 3.00)<br>Pendientes de Corazón Dorado de 10 mm 18k (S/ 4.20)<br>Pendientes de Corazón Dorado de 7 mm 18k (S/ 4.00) | No (foto individual) |
-| 21 | Aretes Modelo | pendientes de perla granate | Pendientes de Perla Granate 10 mm (S/ 6.80)<br>Pendientes de Perla Granate 6 mm (S/ 4.10) | No (foto individual) |
-| 22 | Aretes Modelo | pendientes dorados de nudo 18k | Pendientes Dorados de Nudo 18k (S/ 6.60)<br>Pendientes Dorados de Nudo 1 mm 18k (S/ 6.60) | No (foto individual) |
-| 23 | Aretes Modelo | pendientes nacarados celeste bebé | Pendientes Nacarados Celeste Bebé 10 mm (S/ 6.80)<br>Pendientes Nacarados Celeste Bebé de 8 mm (S/ 4.60) | No (foto individual) |
+| 11 | Aretes Tendencia | aros plateados | Aros Plateados de 20 mm (S/ 5.50)<br>Aros Plateados de 25 mm (S/ 6.00)<br>Aros Plateados de 35 mm (S/ 7.80)<br>Aros Plateados de 40 mm (S/ 8.60)<br>Aros Plateados de 45 mm (S/ 9.60)<br>Aros Plateados de 50 mm (S/ 10.70) | No (foto individual) |
+| 12 | Aretes Tendencia | elegancia dorada con aros 18k | Elegancia Dorada con Aros de 25 mm 18k (S/ 6.20)<br>Elegancia Dorada con Aros de 30 mm 18k (S/ 7.60)<br>Elegancia Dorada con Aros de 40 mm 18k (S/ 8.60)<br>Elegancia Dorada con Aros de 55 mm 18k (S/ 11.60) | No (foto individual) |
+| 13 | Aretes Tendencia | pendientes de perlas amarillo bebé | Pendientes de Perlas Amarillo Bebé 6 mm (S/ 4.10)<br>Pendientes de Perlas Amarillo Bebé 10 mm (S/ 6.80) | **Sí (comparten foto)** |
+| 14 | Aretes Tendencia | pendientes de perla elegancia | Pendientes de Perla Elegancia 7 mm (S/ 3.60)<br>Pendientes de Perla Elegancia 10 mm (S/ 5.80) | **Sí (comparten foto)** |
+| 15 | Aretes Tendencia | pendientes de diamante | Pendientes de Diamante de 6 mm (S/ 2.80)<br>Pendientes de Diamante de 4 mm (S/ 2.50) | No (foto individual) |
+| 16 | Aretes Tendencia | pendientes de plata | Pendientes de Plata de 30 mm (S/ 7.60)<br>Pendientes de Plata de 12 mm (S/ 7.20) | No (foto individual) |
+| 17 | Aretes Tendencia | pendientes dorados 18k | Pendientes Dorados de 8 mm 18k (S/ 4.20)<br>Pendientes Dorados 7 mm 18k (S/ 5.40) | No (foto individual) |
+| 18 | Aretes Tendencia | pendientes de aro plateados | Pendientes de Aro Plateados de 7 mm (S/ 5.00)<br>Pendientes de Aro Plateados (S/ 9.60)<br>Pendientes de Aro Plateados (S/ 4.20) | No (foto individual) |
+| 19 | Aretes Tendencia | pendientes de corazón | Pendientes de Corazón 4 mm (S/ 2.40)<br>Pendientes de Corazón 7 mm (S/ 3.00) | No (foto individual) |
+| 20 | Aretes Tendencia | pendientes de corazón dorado 18k | Pendientes de Corazón Dorado 6 mm 18k (S/ 3.00)<br>Pendientes de Corazón Dorado de 10 mm 18k (S/ 4.20)<br>Pendientes de Corazón Dorado de 7 mm 18k (S/ 4.00) | No (foto individual) |
+| 21 | Aretes Tendencia | pendientes de perla granate | Pendientes de Perla Granate 10 mm (S/ 6.80)<br>Pendientes de Perla Granate 6 mm (S/ 4.10) | No (foto individual) |
+| 22 | Aretes Tendencia | pendientes dorados de nudo 18k | Pendientes Dorados de Nudo 18k (S/ 6.60)<br>Pendientes Dorados de Nudo 1 mm 18k (S/ 6.60) | No (foto individual) |
+| 23 | Aretes Tendencia | pendientes nacarados celeste bebé | Pendientes Nacarados Celeste Bebé 10 mm (S/ 6.80)<br>Pendientes Nacarados Celeste Bebé de 8 mm (S/ 4.60) | No (foto individual) |
 | 24 | Pulseras | collar cadena argolla gruesa | Collar Cadena Argolla Gruesa 60 cm (S/ 24.90)<br>Collar Cadena Argolla Gruesa 60 cm (S/ 23.50) | No (foto individual) |
 | 25 | Pulseras | collar cadena cúbica delgada dorada | Collar Cadena Cúbica Delgada Dorada 45 cm (S/ 7.20)<br>Collar Cadena Cúbica Delgada Dorada 50 cm (S/ 6.60) | No (foto individual) |
 | 26 | Pulseras | collar cadena dorada | Collar Cadena Dorada 55 cm (S/ 18.90)<br>Collar Cadena Dorada 70 cm (S/ 22.60) | No (foto individual) |
@@ -213,103 +213,103 @@ Estos productos provienen de una sola fotografía cuyo archivo original incluía
 | 37 | Rollo Dorado 18k | 5.40 | No | — | `assets/img/aretes/rollo dorado 18k - 5.40.jpg` |
 | 38 | Triángulo 18k | 3.00 | No | — | `assets/img/aretes/triangulo 18k - 3.0.jpg` |
 
-### Aretes Modelo (93 productos)
+### Aretes Tendencia (93 productos)
 
 | # | Nombre | Precio (S/) | Destacado | Etiqueta (`tag`) | Imagen |
 |---:|---|---:|:---:|---|---|
-| 1 | Aros Plateados de 20 mm | 5.50 | No | — | `assets/img/aretes modelo/Aro plateado de 20 mm - 5.50.jpg` |
-| 2 | Aros Plateados de 25 mm | 6.00 | No | — | `assets/img/aretes modelo/Aro plateado de 25 mm - 6.0.jpg` |
-| 3 | Aros Plateados de 35 mm | 7.80 | No | — | `assets/img/aretes modelo/Aro plateado de 35mm - 7.80.jpg` |
-| 4 | Aros Plateados de 40 mm | 8.60 | No | — | `assets/img/aretes modelo/Aro plateado de 40 mm - 8.60.jpg` |
-| 5 | Aros Plateados de 45 mm | 9.60 | No | — | `assets/img/aretes modelo/Aro plateado de 45 mm - 9.60.jpg` |
-| 6 | Aros Plateados de 50 mm | 10.70 | No | — | `assets/img/aretes modelo/Aro plateado de 50 mm - 10.70.jpg` |
-| 7 | Aros Dorados de 35 mm 14k | 7.80 | Sí | Más vendido | `assets/img/aretes modelo/Aros dorados de 35 mm 14k - 7.80.jpg` |
-| 8 | Aros Dorados Minimalistas 18k | 4.20 | No | — | `assets/img/aretes modelo/Aros dorados minimalista 18k - 4.20.jpg` |
-| 9 | Elegancia Dorada 18k | 4.80 | No | — | `assets/img/aretes modelo/Elegancia dorada 18k- 4.80.jpg` |
-| 10 | Elegancia Dorada con Aros de 25 mm 18k | 6.20 | No | — | `assets/img/aretes modelo/Elegancia dorada con aros de 25 mm 18k - 6.20.jpg` |
-| 11 | Elegancia Dorada con Aros de 30 mm 18k | 7.60 | No | — | `assets/img/aretes modelo/Elegancia dorada con aros de 30 mm 18k- 7.60.jpg` |
-| 12 | Elegancia Dorada con Aros de 40 mm 18k | 8.60 | No | — | `assets/img/aretes modelo/Elegancia dorada con aros de 40 mm 18k - 8.60.jpg` |
-| 13 | Elegancia Dorada con Aros de 55 mm 18k | 11.60 | No | — | `assets/img/aretes modelo/Elegancia dorada con aros de 55 mm 18k - 11.60.jpg` |
-| 14 | Elegancia Dorada con Perlas 18k | 9.60 | Sí | Más vendido | `assets/img/aretes modelo/Elegancia dorada con perlas 18k - 9.60.jpg` |
-| 15 | Pendientes de Perlas Amarillo Bebé 6 mm | 4.10 | No | — | `assets/img/aretes modelo/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg` |
-| 16 | Pendientes de Perlas Amarillo Bebé 10 mm | 6.80 | No | — | `assets/img/aretes modelo/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg` |
-| 17 | Elegancia en Rojo y Oro | 3.60 | No | — | `assets/img/aretes modelo/Elegancia en rojo y oro - 3.60.jpg` |
-| 18 | Elegancia Floral en Plata y Esmalte | 10.80 | Sí | Nuevo | `assets/img/aretes modelo/Elegancia floral en plata y esmalte - 10.80.jpg` |
-| 19 | Elegancia Minimalista con Pendientes de Bola Plateados 3 mm | 2.40 | No | — | `assets/img/aretes modelo/Elegancia minimalista con pendientes de bola plateados 3 mm - 2.40.jpg` |
-| 20 | Pendientes de Perla Elegancia 7 mm | 3.60 | No | — | `assets/img/aretes modelo/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg` |
-| 21 | Pendientes de Perla Elegancia 10 mm | 5.80 | No | — | `assets/img/aretes modelo/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg` |
-| 22 | Pendientes Circulares con Zirconio de Oro Rosa 18k | 3.80 | No | — | `assets/img/aretes modelo/Pendiente circular con zirconio de oro rosa 18K- 3.80.jpg` |
-| 23 | Pendientes con Piedra Zirconio Dorado | 2.00 | No | — | `assets/img/aretes modelo/Pendiente con piedra zirconio dorado - 2.00.jpg` |
-| 24 | Pendientes de 6 mm 18k | 3.80 | No | — | `assets/img/aretes modelo/Pendiente de 6 mm 18K - 3.80.jpg` |
-| 25 | Pendientes de Diamante de 6 mm | 2.80 | No | — | `assets/img/aretes modelo/Pendiente de diamante de 6 mm - 2.80.jpg` |
-| 26 | Pendientes de Gato con Lazo Rojo 18k | 5.50 | Sí | Nuevo | `assets/img/aretes modelo/Pendiente de gato con lazo rojo 18k - 5.50.jpg` |
-| 27 | Pendientes de Hojas de Plata | 9.80 | No | — | `assets/img/aretes modelo/Pendiente de hojas de plata en primer plano - 9.80.jpg` |
-| 28 | Pendientes de Lazo Dorado con Zafiro Azul 18k | 5.20 | Sí | Destacado | `assets/img/aretes modelo/Pendiente de lazo dorado con zafiro azul 18k - 5.20.jpg` |
-| 29 | Pendientes de Nudo de 10 mm | 5.60 | No | — | `assets/img/aretes modelo/Pendiente de nudo de 10 mm - 5.60.jpg` |
-| 30 | Pendientes de Nudo Dorado 18k | 5.60 | No | — | `assets/img/aretes modelo/Pendiente de nudo dorado 18k- 5.60.jpg` |
-| 31 | Pendientes de Perla y Cristal de 20 mm | 8.80 | Sí | Más vendido | `assets/img/aretes modelo/Pendiente de perla y cristal de 20 mm - 8.80.jpg` |
-| 32 | Pendientes de Plata de 30 mm | 7.60 | No | — | `assets/img/aretes modelo/Pendiente de plata con detalle de 30 mm - 7.60.jpg` |
-| 33 | Pendientes de Plata de 12 mm | 7.20 | No | — | `assets/img/aretes modelo/Pendiente de plata de 12 mm - 7.20.jpg` |
-| 34 | Pendientes Dorados de 8 mm 18k | 4.20 | No | — | `assets/img/aretes modelo/Pendiente dorado con detalle de 8 mm 18k - 4.20.jpg` |
-| 35 | Pendientes Dorados de Lujo 18k | 9.80 | Sí | Destacado | `assets/img/aretes modelo/Pendiente dorado de lujo con detalle ampliado 18k - 9.80.jpg` |
-| 36 | Pendientes Dorados Lenteja 11 mm 18k | 7.20 | No | — | `assets/img/aretes modelo/Pendiente dorados lenteja 11mm 18k - 7.20.jpg` |
-| 37 | Pendientes Multicolor Plateados | 9.80 | No | — | `assets/img/aretes modelo/Pendiente multicolor plateado- 9.80.jpg` |
-| 38 | Pendientes Negros de Oro 4 mm | 2.50 | No | — | `assets/img/aretes modelo/Pendiente negro de oro con detalle 4 mm - 2.50.jpg` |
-| 39 | Pendientes Rojos Brillantes de 10 mm | 5.80 | No | — | `assets/img/aretes modelo/Pendiente rojo brillante y detalle de 10 mm - 5.80.jpg` |
-| 40 | Pendientes Rojos | 5.60 | No | — | `assets/img/aretes modelo/Pendiente rojo con detalle de joyería  - 5.60.jpg` |
-| 41 | Pendientes Rosa Bebé | 5.60 | No | — | `assets/img/aretes modelo/Pendiente rosa bebé con detalle de joyería - 5.60.jpg` |
-| 42 | Pendientes Rubí | 2.80 | No | — | `assets/img/aretes modelo/Pendiente Rubí - 2.80.jpg` |
-| 43 | Pendientes Triangulares de Plata de 6 mm | 3.00 | No | — | `assets/img/aretes modelo/Pendiente triangular de plata de 6 mm - 3.00.jpg` |
-| 44 | Pendientes con Rubí y Zirconio de 8 mm 18k | 3.80 | No | — | `assets/img/aretes modelo/Pendientes con rubí y zirconio de 8 mm 18k - 3.80.jpg` |
-| 45 | Pendientes de Aro Bicolor | 6.80 | No | — | `assets/img/aretes modelo/Pendientes de aro bicolor en primer plano - 6.80.jpg` |
-| 46 | Pendientes de Aro | 9.80 | No | — | `assets/img/aretes modelo/Pendientes de aro con detalle de medidas - 9.80.jpg` |
-| 47 | Pendientes de Aro Dorados con Bolita 18k | 5.20 | No | — | `assets/img/aretes modelo/Pendientes de aro dorados con bolita 18k - 5.20.jpg` |
-| 48 | Pendientes de Aro Dorados con Corazones 18k | 9.80 | Sí | Más vendido | `assets/img/aretes modelo/Pendientes de aro dorados con corazones 18k - 9.80.jpg` |
-| 49 | Pendientes de Aro Dorados de 30 mm 14k | 10.00 | No | — | `assets/img/aretes modelo/Pendientes de aro dorados con detalle de 30 mm 14k - 10.00.jpg` |
-| 50 | Pendientes de Aro Dorados con Esfera Colgante | 4.60 | No | — | `assets/img/aretes modelo/Pendientes de aro dorados con esfera colgante - 4.60.jpg` |
-| 51 | Pendientes de Aro Dorados Lujo 18k | 9.60 | No | — | `assets/img/aretes modelo/Pendientes de aro dorados lujo 18k- 9.60.jpg` |
-| 52 | Pendientes de Aro Dorados Rugosos 18k | 9.20 | No | — | `assets/img/aretes modelo/Pendientes de aro dorados rugoso 18k- 9.20.jpg` |
-| 53 | Pendientes de Aro Plateados Minimalistas | 4.20 | No | — | `assets/img/aretes modelo/Pendientes de aro plateado minimalista- 4.20.jpg` |
-| 54 | Pendientes de Aro Plateados de 7 mm | 5.00 | No | — | `assets/img/aretes modelo/Pendientes de aro plateados con detalle de 7 mm - 5.0.jpg` |
-| 55 | Pendientes de Aro Plateados | 9.60 | No | — | `assets/img/aretes modelo/Pendientes de aro plateados en primer plano - 9.60.jpg` |
-| 56 | Pendientes de Aro Plateados | 4.20 | No | — | `assets/img/aretes modelo/Pendientes de aro plateados_ elegancia en detalle - 4.20.jpg` |
-| 57 | Pendientes de Búhos Dorados | 5.50 | No | — | `assets/img/aretes modelo/Pendientes de buhos dorados 5.50.jpg` |
-| 58 | Pendientes de Cereza Dorados de 10 mm | 6.80 | No | — | `assets/img/aretes modelo/Pendientes de cereza dorados de 10 mm - 6.80.jpg` |
-| 59 | Pendientes de Corazón 4 mm | 2.40 | No | — | `assets/img/aretes modelo/Pendientes de corazón 4 mm - 2.40.jpg` |
-| 60 | Pendientes de Corazón 7 mm | 3.00 | No | — | `assets/img/aretes modelo/Pendientes de corazón 7 mm - 3.0.jpg` |
-| 61 | Pendientes de Corazón Dorado 6 mm 18k | 3.00 | No | — | `assets/img/aretes modelo/Pendientes de corazón dorado 6mm 18k - 3.00.jpg` |
-| 62 | Pendientes de Corazón Dorado de 10 mm 18k | 4.20 | No | — | `assets/img/aretes modelo/Pendientes de corazón dorado de 10 mm 18k - 4.20.jpg` |
-| 63 | Pendientes de Corazón Dorado de 7 mm 18k | 4.00 | No | — | `assets/img/aretes modelo/Pendientes de corazón dorado de 7 mm 18k - 4.00.jpg` |
-| 64 | Pendientes de Corazón Dorado de 8 mm 14k | 3.00 | No | — | `assets/img/aretes modelo/Pendientes de Corazón Dorado de 8 mm 14k - 3.00.jpg` |
-| 65 | Pendientes de Corazón Dorados 18k | 4.50 | No | — | `assets/img/aretes modelo/Pendientes de corazón dorados 18k - 4.50.jpg` |
-| 66 | Pendientes de Corazón en Plata de 10 mm | 4.20 | No | — | `assets/img/aretes modelo/Pendientes de corazón en plata de 10 mm - 4.20.jpg` |
-| 67 | Pendientes de Diamante de 4 mm | 2.50 | No | — | `assets/img/aretes modelo/Pendientes de diamante de 4 mm - 2.50.jpg` |
-| 68 | Pendientes de Lazo en Oro 18k | 6.80 | No | — | `assets/img/aretes modelo/Pendientes de lazo en oro 18k - 6.80.jpg` |
-| 69 | Pendientes de Mariquita Dorados | 9.80 | No | — | `assets/img/aretes modelo/Pendientes de mariquita dorados con medidas - 9.80.jpg` |
-| 70 | Pendientes de Perla Granate 10 mm | 6.80 | No | — | `assets/img/aretes modelo/Pendientes de perla granate 10 mm - 6.80.jpg` |
-| 71 | Pendientes de Perla Granate 6 mm | 4.10 | No | — | `assets/img/aretes modelo/Pendientes de perla granate 6 mm - 4.10.jpg` |
-| 72 | Pendientes de Perla Lavanda 10 mm | 6.80 | No | — | `assets/img/aretes modelo/Pendientes de perla lavanda 10 mm - 6.80 -.jpg` |
-| 73 | Pendientes de Perla Verde Bebé de 6 mm | 4.10 | No | — | `assets/img/aretes modelo/Pendientes de perla verde bebe de 6 mm - 4.10.jpg` |
-| 74 | Pendientes de Perlas | 6.80 | No | — | `assets/img/aretes modelo/Pendientes de perlas con detalle ampliado - 6.80.jpg` |
-| 75 | Pendientes de Plata con Flor y Perla 20 mm | 8.60 | No | — | `assets/img/aretes modelo/Pendientes de plata con flor y perla - 20mm - 8.60.jpg` |
-| 76 | Pendientes de Plata Cuadrados | 3.00 | No | — | `assets/img/aretes modelo/Pendientes de plata cuadrado - 3.00.jpg` |
-| 77 | Pendientes de Rubí de 5 mm | 3.60 | No | — | `assets/img/aretes modelo/Pendientes de rubí de 5 mm - 3.60.jpg` |
-| 78 | Pendientes Dorados Colgantes 18k | 6.60 | No | — | `assets/img/aretes modelo/Pendientes dorados  colgantes 18k- 6.60.jpg` |
-| 79 | Pendientes Dorados 7 mm 18k | 5.40 | No | — | `assets/img/aretes modelo/Pendientes Dorados 7mm 18k - 5.40.jpg` |
-| 80 | Pendientes Dorados Colgantes 14k | 6.60 | No | — | `assets/img/aretes modelo/Pendientes dorados colgantes 14k - 6.60.jpg` |
-| 81 | Pendientes Dorados Cuadrados 18k | 3.00 | No | — | `assets/img/aretes modelo/Pendientes dorados cuadrados 18k - 3.00.jpg` |
-| 82 | Pendientes Dorados de Nudo 18k | 6.60 | No | — | `assets/img/aretes modelo/Pendientes dorados de nudo 18k - 6.60.jpg` |
-| 83 | Pendientes Dorados de Nudo 1 mm 18k | 6.60 | No | — | `assets/img/aretes modelo/Pendientes dorados de nudo 1mm 18k - 6.60.jpeg` |
-| 84 | Pendientes Dorados Flor de 9 mm 18k | 3.60 | No | — | `assets/img/aretes modelo/Pendientes dorados flor de 9 mm 18k - 3.60.jpg` |
-| 85 | Pendientes Estrella 18k | 3.20 | No | — | `assets/img/aretes modelo/Pendientes estrella 18k - 3.20.jpg` |
-| 86 | Pendientes Florales de Lujo con Diamantes 18k | 9.20 | Sí | Destacado | `assets/img/aretes modelo/Pendientes florales de lujo con diamantes 18k- 9.20.jpg` |
-| 87 | Pendientes Gotas Dorados 18k | 4.80 | No | — | `assets/img/aretes modelo/Pendientes Gotas dorados 18k- 4.80.jpg` |
-| 88 | Pendientes Hamsa B 18k | 9.80 | Sí | Nuevo | `assets/img/aretes modelo/Pendientes Hamsa B 18k- 9.80.jpg` |
-| 89 | Pendientes Nacarados Celeste Bebé 10 mm | 6.80 | No | — | `assets/img/aretes modelo/Pendientes nacarados celeste bebe 10 mm - 6.80.jpg` |
-| 90 | Pendientes Nacarados Celeste Bebé de 8 mm | 4.60 | No | — | `assets/img/aretes modelo/Pendientes nacarados celeste bebe de 8m - 4.60.jpg` |
-| 91 | Pendientes Plateados Colgantes | 6.60 | No | — | `assets/img/aretes modelo/Pendientes plateados colgantes- 6.60.jpg` |
-| 92 | Pendientes Turquesa de 10 mm | 5.80 | No | — | `assets/img/aretes modelo/Pendientes turquesa de 10 mm - 5.80.jpg` |
-| 93 | Pendientes de Perla Blanca con Dorado 18k | 3.50 | No | — | `assets/img/aretes modelo/Perla blanca con dorado 18k - 3.50.jpg` |
+| 1 | Aros Plateados de 20 mm | 5.50 | No | — | `assets/img/aretes tendencia/Aro plateado de 20 mm - 5.50.jpg` |
+| 2 | Aros Plateados de 25 mm | 6.00 | No | — | `assets/img/aretes tendencia/Aro plateado de 25 mm - 6.0.jpg` |
+| 3 | Aros Plateados de 35 mm | 7.80 | No | — | `assets/img/aretes tendencia/Aro plateado de 35mm - 7.80.jpg` |
+| 4 | Aros Plateados de 40 mm | 8.60 | No | — | `assets/img/aretes tendencia/Aro plateado de 40 mm - 8.60.jpg` |
+| 5 | Aros Plateados de 45 mm | 9.60 | No | — | `assets/img/aretes tendencia/Aro plateado de 45 mm - 9.60.jpg` |
+| 6 | Aros Plateados de 50 mm | 10.70 | No | — | `assets/img/aretes tendencia/Aro plateado de 50 mm - 10.70.jpg` |
+| 7 | Aros Dorados de 35 mm 14k | 7.80 | Sí | Más vendido | `assets/img/aretes tendencia/Aros dorados de 35 mm 14k - 7.80.jpg` |
+| 8 | Aros Dorados Minimalistas 18k | 4.20 | No | — | `assets/img/aretes tendencia/Aros dorados minimalista 18k - 4.20.jpg` |
+| 9 | Elegancia Dorada 18k | 4.80 | No | — | `assets/img/aretes tendencia/Elegancia dorada 18k- 4.80.jpg` |
+| 10 | Elegancia Dorada con Aros de 25 mm 18k | 6.20 | No | — | `assets/img/aretes tendencia/Elegancia dorada con aros de 25 mm 18k - 6.20.jpg` |
+| 11 | Elegancia Dorada con Aros de 30 mm 18k | 7.60 | No | — | `assets/img/aretes tendencia/Elegancia dorada con aros de 30 mm 18k- 7.60.jpg` |
+| 12 | Elegancia Dorada con Aros de 40 mm 18k | 8.60 | No | — | `assets/img/aretes tendencia/Elegancia dorada con aros de 40 mm 18k - 8.60.jpg` |
+| 13 | Elegancia Dorada con Aros de 55 mm 18k | 11.60 | No | — | `assets/img/aretes tendencia/Elegancia dorada con aros de 55 mm 18k - 11.60.jpg` |
+| 14 | Elegancia Dorada con Perlas 18k | 9.60 | Sí | Más vendido | `assets/img/aretes tendencia/Elegancia dorada con perlas 18k - 9.60.jpg` |
+| 15 | Pendientes de Perlas Amarillo Bebé 6 mm | 4.10 | No | — | `assets/img/aretes tendencia/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg` |
+| 16 | Pendientes de Perlas Amarillo Bebé 10 mm | 6.80 | No | — | `assets/img/aretes tendencia/Elegancia en perlas amarillo bebe de 6 mm - 4.10 - 10 mm - 6.80.jpg` |
+| 17 | Elegancia en Rojo y Oro | 3.60 | No | — | `assets/img/aretes tendencia/Elegancia en rojo y oro - 3.60.jpg` |
+| 18 | Elegancia Floral en Plata y Esmalte | 10.80 | Sí | Nuevo | `assets/img/aretes tendencia/Elegancia floral en plata y esmalte - 10.80.jpg` |
+| 19 | Elegancia Minimalista con Pendientes de Bola Plateados 3 mm | 2.40 | No | — | `assets/img/aretes tendencia/Elegancia minimalista con pendientes de bola plateados 3 mm - 2.40.jpg` |
+| 20 | Pendientes de Perla Elegancia 7 mm | 3.60 | No | — | `assets/img/aretes tendencia/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg` |
+| 21 | Pendientes de Perla Elegancia 10 mm | 5.80 | No | — | `assets/img/aretes tendencia/Elegancia Perla de 7 mm - 3.60 - 10 mm - 5.80.jpg` |
+| 22 | Pendientes Circulares con Zirconio de Oro Rosa 18k | 3.80 | No | — | `assets/img/aretes tendencia/Pendiente circular con zirconio de oro rosa 18K- 3.80.jpg` |
+| 23 | Pendientes con Piedra Zirconio Dorado | 2.00 | No | — | `assets/img/aretes tendencia/Pendiente con piedra zirconio dorado - 2.00.jpg` |
+| 24 | Pendientes de 6 mm 18k | 3.80 | No | — | `assets/img/aretes tendencia/Pendiente de 6 mm 18K - 3.80.jpg` |
+| 25 | Pendientes de Diamante de 6 mm | 2.80 | No | — | `assets/img/aretes tendencia/Pendiente de diamante de 6 mm - 2.80.jpg` |
+| 26 | Pendientes de Gato con Lazo Rojo 18k | 5.50 | Sí | Nuevo | `assets/img/aretes tendencia/Pendiente de gato con lazo rojo 18k - 5.50.jpg` |
+| 27 | Pendientes de Hojas de Plata | 9.80 | No | — | `assets/img/aretes tendencia/Pendiente de hojas de plata en primer plano - 9.80.jpg` |
+| 28 | Pendientes de Lazo Dorado con Zafiro Azul 18k | 5.20 | Sí | Destacado | `assets/img/aretes tendencia/Pendiente de lazo dorado con zafiro azul 18k - 5.20.jpg` |
+| 29 | Pendientes de Nudo de 10 mm | 5.60 | No | — | `assets/img/aretes tendencia/Pendiente de nudo de 10 mm - 5.60.jpg` |
+| 30 | Pendientes de Nudo Dorado 18k | 5.60 | No | — | `assets/img/aretes tendencia/Pendiente de nudo dorado 18k- 5.60.jpg` |
+| 31 | Pendientes de Perla y Cristal de 20 mm | 8.80 | Sí | Más vendido | `assets/img/aretes tendencia/Pendiente de perla y cristal de 20 mm - 8.80.jpg` |
+| 32 | Pendientes de Plata de 30 mm | 7.60 | No | — | `assets/img/aretes tendencia/Pendiente de plata con detalle de 30 mm - 7.60.jpg` |
+| 33 | Pendientes de Plata de 12 mm | 7.20 | No | — | `assets/img/aretes tendencia/Pendiente de plata de 12 mm - 7.20.jpg` |
+| 34 | Pendientes Dorados de 8 mm 18k | 4.20 | No | — | `assets/img/aretes tendencia/Pendiente dorado con detalle de 8 mm 18k - 4.20.jpg` |
+| 35 | Pendientes Dorados de Lujo 18k | 9.80 | Sí | Destacado | `assets/img/aretes tendencia/Pendiente dorado de lujo con detalle ampliado 18k - 9.80.jpg` |
+| 36 | Pendientes Dorados Lenteja 11 mm 18k | 7.20 | No | — | `assets/img/aretes tendencia/Pendiente dorados lenteja 11mm 18k - 7.20.jpg` |
+| 37 | Pendientes Multicolor Plateados | 9.80 | No | — | `assets/img/aretes tendencia/Pendiente multicolor plateado- 9.80.jpg` |
+| 38 | Pendientes Negros de Oro 4 mm | 2.50 | No | — | `assets/img/aretes tendencia/Pendiente negro de oro con detalle 4 mm - 2.50.jpg` |
+| 39 | Pendientes Rojos Brillantes de 10 mm | 5.80 | No | — | `assets/img/aretes tendencia/Pendiente rojo brillante y detalle de 10 mm - 5.80.jpg` |
+| 40 | Pendientes Rojos | 5.60 | No | — | `assets/img/aretes tendencia/Pendiente rojo con detalle de joyería  - 5.60.jpg` |
+| 41 | Pendientes Rosa Bebé | 5.60 | No | — | `assets/img/aretes tendencia/Pendiente rosa bebé con detalle de joyería - 5.60.jpg` |
+| 42 | Pendientes Rubí | 2.80 | No | — | `assets/img/aretes tendencia/Pendiente Rubí - 2.80.jpg` |
+| 43 | Pendientes Triangulares de Plata de 6 mm | 3.00 | No | — | `assets/img/aretes tendencia/Pendiente triangular de plata de 6 mm - 3.00.jpg` |
+| 44 | Pendientes con Rubí y Zirconio de 8 mm 18k | 3.80 | No | — | `assets/img/aretes tendencia/Pendientes con rubí y zirconio de 8 mm 18k - 3.80.jpg` |
+| 45 | Pendientes de Aro Bicolor | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes de aro bicolor en primer plano - 6.80.jpg` |
+| 46 | Pendientes de Aro | 9.80 | No | — | `assets/img/aretes tendencia/Pendientes de aro con detalle de medidas - 9.80.jpg` |
+| 47 | Pendientes de Aro Dorados con Bolita 18k | 5.20 | No | — | `assets/img/aretes tendencia/Pendientes de aro dorados con bolita 18k - 5.20.jpg` |
+| 48 | Pendientes de Aro Dorados con Corazones 18k | 9.80 | Sí | Más vendido | `assets/img/aretes tendencia/Pendientes de aro dorados con corazones 18k - 9.80.jpg` |
+| 49 | Pendientes de Aro Dorados de 30 mm 14k | 10.00 | No | — | `assets/img/aretes tendencia/Pendientes de aro dorados con detalle de 30 mm 14k - 10.00.jpg` |
+| 50 | Pendientes de Aro Dorados con Esfera Colgante | 4.60 | No | — | `assets/img/aretes tendencia/Pendientes de aro dorados con esfera colgante - 4.60.jpg` |
+| 51 | Pendientes de Aro Dorados Lujo 18k | 9.60 | No | — | `assets/img/aretes tendencia/Pendientes de aro dorados lujo 18k- 9.60.jpg` |
+| 52 | Pendientes de Aro Dorados Rugosos 18k | 9.20 | No | — | `assets/img/aretes tendencia/Pendientes de aro dorados rugoso 18k- 9.20.jpg` |
+| 53 | Pendientes de Aro Plateados Minimalistas | 4.20 | No | — | `assets/img/aretes tendencia/Pendientes de aro plateado minimalista- 4.20.jpg` |
+| 54 | Pendientes de Aro Plateados de 7 mm | 5.00 | No | — | `assets/img/aretes tendencia/Pendientes de aro plateados con detalle de 7 mm - 5.0.jpg` |
+| 55 | Pendientes de Aro Plateados | 9.60 | No | — | `assets/img/aretes tendencia/Pendientes de aro plateados en primer plano - 9.60.jpg` |
+| 56 | Pendientes de Aro Plateados | 4.20 | No | — | `assets/img/aretes tendencia/Pendientes de aro plateados_ elegancia en detalle - 4.20.jpg` |
+| 57 | Pendientes de Búhos Dorados | 5.50 | No | — | `assets/img/aretes tendencia/Pendientes de buhos dorados 5.50.jpg` |
+| 58 | Pendientes de Cereza Dorados de 10 mm | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes de cereza dorados de 10 mm - 6.80.jpg` |
+| 59 | Pendientes de Corazón 4 mm | 2.40 | No | — | `assets/img/aretes tendencia/Pendientes de corazón 4 mm - 2.40.jpg` |
+| 60 | Pendientes de Corazón 7 mm | 3.00 | No | — | `assets/img/aretes tendencia/Pendientes de corazón 7 mm - 3.0.jpg` |
+| 61 | Pendientes de Corazón Dorado 6 mm 18k | 3.00 | No | — | `assets/img/aretes tendencia/Pendientes de corazón dorado 6mm 18k - 3.00.jpg` |
+| 62 | Pendientes de Corazón Dorado de 10 mm 18k | 4.20 | No | — | `assets/img/aretes tendencia/Pendientes de corazón dorado de 10 mm 18k - 4.20.jpg` |
+| 63 | Pendientes de Corazón Dorado de 7 mm 18k | 4.00 | No | — | `assets/img/aretes tendencia/Pendientes de corazón dorado de 7 mm 18k - 4.00.jpg` |
+| 64 | Pendientes de Corazón Dorado de 8 mm 14k | 3.00 | No | — | `assets/img/aretes tendencia/Pendientes de Corazón Dorado de 8 mm 14k - 3.00.jpg` |
+| 65 | Pendientes de Corazón Dorados 18k | 4.50 | No | — | `assets/img/aretes tendencia/Pendientes de corazón dorados 18k - 4.50.jpg` |
+| 66 | Pendientes de Corazón en Plata de 10 mm | 4.20 | No | — | `assets/img/aretes tendencia/Pendientes de corazón en plata de 10 mm - 4.20.jpg` |
+| 67 | Pendientes de Diamante de 4 mm | 2.50 | No | — | `assets/img/aretes tendencia/Pendientes de diamante de 4 mm - 2.50.jpg` |
+| 68 | Pendientes de Lazo en Oro 18k | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes de lazo en oro 18k - 6.80.jpg` |
+| 69 | Pendientes de Mariquita Dorados | 9.80 | No | — | `assets/img/aretes tendencia/Pendientes de mariquita dorados con medidas - 9.80.jpg` |
+| 70 | Pendientes de Perla Granate 10 mm | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes de perla granate 10 mm - 6.80.jpg` |
+| 71 | Pendientes de Perla Granate 6 mm | 4.10 | No | — | `assets/img/aretes tendencia/Pendientes de perla granate 6 mm - 4.10.jpg` |
+| 72 | Pendientes de Perla Lavanda 10 mm | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes de perla lavanda 10 mm - 6.80 -.jpg` |
+| 73 | Pendientes de Perla Verde Bebé de 6 mm | 4.10 | No | — | `assets/img/aretes tendencia/Pendientes de perla verde bebe de 6 mm - 4.10.jpg` |
+| 74 | Pendientes de Perlas | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes de perlas con detalle ampliado - 6.80.jpg` |
+| 75 | Pendientes de Plata con Flor y Perla 20 mm | 8.60 | No | — | `assets/img/aretes tendencia/Pendientes de plata con flor y perla - 20mm - 8.60.jpg` |
+| 76 | Pendientes de Plata Cuadrados | 3.00 | No | — | `assets/img/aretes tendencia/Pendientes de plata cuadrado - 3.00.jpg` |
+| 77 | Pendientes de Rubí de 5 mm | 3.60 | No | — | `assets/img/aretes tendencia/Pendientes de rubí de 5 mm - 3.60.jpg` |
+| 78 | Pendientes Dorados Colgantes 18k | 6.60 | No | — | `assets/img/aretes tendencia/Pendientes dorados  colgantes 18k- 6.60.jpg` |
+| 79 | Pendientes Dorados 7 mm 18k | 5.40 | No | — | `assets/img/aretes tendencia/Pendientes Dorados 7mm 18k - 5.40.jpg` |
+| 80 | Pendientes Dorados Colgantes 14k | 6.60 | No | — | `assets/img/aretes tendencia/Pendientes dorados colgantes 14k - 6.60.jpg` |
+| 81 | Pendientes Dorados Cuadrados 18k | 3.00 | No | — | `assets/img/aretes tendencia/Pendientes dorados cuadrados 18k - 3.00.jpg` |
+| 82 | Pendientes Dorados de Nudo 18k | 6.60 | No | — | `assets/img/aretes tendencia/Pendientes dorados de nudo 18k - 6.60.jpg` |
+| 83 | Pendientes Dorados de Nudo 1 mm 18k | 6.60 | No | — | `assets/img/aretes tendencia/Pendientes dorados de nudo 1mm 18k - 6.60.jpeg` |
+| 84 | Pendientes Dorados Flor de 9 mm 18k | 3.60 | No | — | `assets/img/aretes tendencia/Pendientes dorados flor de 9 mm 18k - 3.60.jpg` |
+| 85 | Pendientes Estrella 18k | 3.20 | No | — | `assets/img/aretes tendencia/Pendientes estrella 18k - 3.20.jpg` |
+| 86 | Pendientes Florales de Lujo con Diamantes 18k | 9.20 | Sí | Destacado | `assets/img/aretes tendencia/Pendientes florales de lujo con diamantes 18k- 9.20.jpg` |
+| 87 | Pendientes Gotas Dorados 18k | 4.80 | No | — | `assets/img/aretes tendencia/Pendientes Gotas dorados 18k- 4.80.jpg` |
+| 88 | Pendientes Hamsa B 18k | 9.80 | Sí | Nuevo | `assets/img/aretes tendencia/Pendientes Hamsa B 18k- 9.80.jpg` |
+| 89 | Pendientes Nacarados Celeste Bebé 10 mm | 6.80 | No | — | `assets/img/aretes tendencia/Pendientes nacarados celeste bebe 10 mm - 6.80.jpg` |
+| 90 | Pendientes Nacarados Celeste Bebé de 8 mm | 4.60 | No | — | `assets/img/aretes tendencia/Pendientes nacarados celeste bebe de 8m - 4.60.jpg` |
+| 91 | Pendientes Plateados Colgantes | 6.60 | No | — | `assets/img/aretes tendencia/Pendientes plateados colgantes- 6.60.jpg` |
+| 92 | Pendientes Turquesa de 10 mm | 5.80 | No | — | `assets/img/aretes tendencia/Pendientes turquesa de 10 mm - 5.80.jpg` |
+| 93 | Pendientes de Perla Blanca con Dorado 18k | 3.50 | No | — | `assets/img/aretes tendencia/Perla blanca con dorado 18k - 3.50.jpg` |
 
 ### Pulseras (72 productos)
 
