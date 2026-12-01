@@ -1,6 +1,6 @@
 # Mateo Import. — Sitio Web
 
-Tienda web responsiva para **Mateo Import.** (**Dijes**, **Aretes**, **Aretes Tendencia** y **Pulseras**) con carrito de compras persistente, envío directo de pedidos por WhatsApp al **+51 931 088 900**, tiendas físicas en Cercado de Lima y envíos a todo el Perú.
+Tienda web responsiva para **Mateo Import.** (**Dijes**, **Aretes**, **Aretes Tendencia** y **Pulseras**) con carrito de compras persistente, envío directo de pedidos por WhatsApp al **+51 935 915 481**, tiendas físicas en Cercado de Lima y envíos a todo el Perú.
 
 ## Tiendas Físicas y Envíos
 - **Galería Cusco:** Jr. Cusco 716, Tienda 216 y Tienda 225 — Cercado de Lima.

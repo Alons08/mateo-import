@@ -6,8 +6,8 @@
 
 window.MATEO_CONFIG = {
   brandName: 'Mateo Import.',
-  whatsappNumber: '51931088900', // Código de país Perú (51) + 931088900
-  displayPhone: '931 088 900',
+  whatsappNumber: '51935915481', // Código de país Perú (51) + 935915481
+  displayPhone: '935 915 481',
   currencySymbol: 'S/'
 };
 
