@@ -4,6 +4,7 @@
 
 (function () {
   const CART_KEY = 'mateo_import_cart_v1';
+  const CART_TTL_MS = 12 * 60 * 60 * 1000; // 12 horas
   const CONFIG = window.MATEO_CONFIG;
   const PRODUCTS = window.MATEO_PRODUCTS || [];
 
@@ -32,14 +33,36 @@
       const raw = localStorage.getItem(CART_KEY);
       if (!raw) return [];
       const parsed = JSON.parse(raw);
-      return Array.isArray(parsed) ? parsed : [];
+
+      // Compatibilidad con carritos antiguos guardados como arreglo simple
+      if (Array.isArray(parsed)) {
+        if (parsed.length > 0) {
+          localStorage.setItem(CART_KEY, JSON.stringify({ items: parsed, updatedAt: Date.now() }));
+        }
+        return parsed;
+      }
+
+      if (parsed && Array.isArray(parsed.items)) {
+        const updatedAt = Number(parsed.updatedAt) || 0;
+        if (Date.now() - updatedAt > CART_TTL_MS) {
+          localStorage.removeItem(CART_KEY);
+          return [];
+        }
+        return parsed.items;
+      }
+
+      return [];
     } catch {
       return [];
     }
   }
 
   function saveCart() {
-    localStorage.setItem(CART_KEY, JSON.stringify(cart));
+    if (cart.length === 0) {
+      localStorage.removeItem(CART_KEY);
+    } else {
+      localStorage.setItem(CART_KEY, JSON.stringify({ items: cart, updatedAt: Date.now() }));
+    }
     renderCartUI();
   }
 
