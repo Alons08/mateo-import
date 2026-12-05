@@ -585,8 +585,8 @@ button {
 /* Category Cards */
 .category-grid {
   display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 16px;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
 }
 
 .category-card {
@@ -1811,13 +1811,6 @@ button {
 }
 
 /* Responsive Breakpoints */
-@media (max-width: 1160px) {
-  .category-grid {
-    grid-template-columns: repeat(3, 1fr);
-    gap: 18px;
-  }
-}
-
 @media (max-width: 1024px) {
   .brand-tagline {
     display: none;

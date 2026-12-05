@@ -499,7 +499,7 @@
 
     const urlParams = new URLSearchParams(window.location.search);
     const initialCat = (urlParams.get('categoria') || 'todos').toLowerCase();
-    const validCats = ['todos', 'dijes', 'aretes-colgantes', 'argollas', 'aretes-de-boton', 'pulseras'];
+    const validCats = ['todos', 'dijes', 'aretes-colgantes', 'argollas', 'aretes-de-boton', 'pulseras', 'cadenas'];
 
     let activeCategory = validCats.includes(initialCat) ? initialCat : 'todos';
     let searchQuery = '';
