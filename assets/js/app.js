@@ -151,6 +151,7 @@
         </div>
         <div class="cart-items" id="cartItemsContainer"></div>
         <div class="cart-footer" id="cartFooter">
+          <div class="cart-min-note" id="cartMinNote"></div>
           <div class="cart-customer-fields">
             <input type="text" id="cartCustomerName" class="cart-input" placeholder="Tu nombre (opcional)" />
           </div>
@@ -285,6 +286,15 @@
     }
 
     footer.style.display = 'flex';
+    const minNote = document.getElementById('cartMinNote');
+    if (minNote) {
+      if (totalItems < 6) {
+        const remaining = 6 - totalItems;
+        minNote.innerHTML = `Los precios publicados aplican desde <strong>6 unidades variadas</strong>. Te ${remaining === 1 ? 'falta <strong>1 unidad</strong>' : `faltan <strong>${remaining} unidades</strong>`} para completar el mínimo.`;
+      } else {
+        minNote.innerHTML = `¡Listo! Ya cumples con el mínimo de <strong>6 unidades variadas</strong> (${totalItems} unidades en tu carrito).`;
+      }
+    }
     container.innerHTML = detailed
       .map(
         ({ product, qty, subtotal }) => `
@@ -465,9 +475,8 @@
     const resultsCount = document.getElementById('catalogResultsCount');
 
     const urlParams = new URLSearchParams(window.location.search);
-    const rawCat = (urlParams.get('categoria') || 'todos').toLowerCase();
-    const initialCat = rawCat === 'aretes-modelo' ? 'aretes-tendencia' : rawCat;
-    const validCats = ['todos', 'dijes', 'aretes', 'aretes-tendencia', 'pulseras'];
+    const initialCat = (urlParams.get('categoria') || 'todos').toLowerCase();
+    const validCats = ['todos', 'dijes', 'aretes-colgantes', 'argollas', 'aretes-de-boton', 'pulseras'];
 
     let activeCategory = validCats.includes(initialCat) ? initialCat : 'todos';
     let searchQuery = '';
@@ -578,8 +587,12 @@
 
     const menuToggle = document.getElementById('menuToggle');
     const mobileNav = document.getElementById('mobileNav');
+    const siteHeader = document.querySelector('.site-header');
     if (menuToggle && mobileNav) {
       menuToggle.addEventListener('click', () => {
+        if (siteHeader) {
+          mobileNav.style.top = `${Math.max(0, Math.round(siteHeader.getBoundingClientRect().bottom))}px`;
+        }
         const isOpen = mobileNav.classList.toggle('open');
         menuToggle.setAttribute('aria-expanded', String(isOpen));
         document.body.style.overflow = isOpen ? 'hidden' : '';
