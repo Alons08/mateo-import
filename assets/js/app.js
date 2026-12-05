@@ -290,9 +290,9 @@
     if (minNote) {
       if (totalItems < 6) {
         const remaining = 6 - totalItems;
-        minNote.innerHTML = `Los precios publicados aplican desde <strong>6 unidades variadas</strong>. Te ${remaining === 1 ? 'falta <strong>1 unidad</strong>' : `faltan <strong>${remaining} unidades</strong>`} para completar el mínimo.`;
+        minNote.innerHTML = `Mínimo <strong>6 unidades variadas</strong> · ${remaining === 1 ? 'falta <strong>1</strong>' : `faltan <strong>${remaining}</strong>`}`;
       } else {
-        minNote.innerHTML = `¡Listo! Ya cumples con el mínimo de <strong>6 unidades variadas</strong> (${totalItems} unidades en tu carrito).`;
+        minNote.innerHTML = `Mínimo <strong>6 unidades variadas</strong> · cumplido ✓`;
       }
     }
     container.innerHTML = detailed
