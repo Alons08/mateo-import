@@ -134,7 +134,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-arbol-dorado-con-diamantes",
-        "name":  "Árbol Dorado con Diamantes",
+        "name":  "Árbol Oro Rosé con Diamantes",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  6.8,
@@ -144,7 +144,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-bola-dorada-18k",
-        "name":  "Bola Dorada 18k",
+        "name":  "Bola Oro Rosé 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.4,
@@ -154,7 +154,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-bola-dorada-8-mm-14k",
-        "name":  "Bola Dorada 8 mm 14k",
+        "name":  "Bola Oro Rosé 8 mm 14k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3,
@@ -164,7 +164,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-cara-virgen-dorado-18k",
-        "name":  "Cara Virgen Dorado 18k",
+        "name":  "Cara Virgen Oro Rosé 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  5.8,
@@ -204,7 +204,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-dorado-1-mm-14k",
-        "name":  "Corazón Dorado 1 mm 14k",
+        "name":  "Corazón Oro Rosé 1 mm 14k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  1.8,
@@ -214,7 +214,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-dorado-1-mm-18k",
-        "name":  "Corazón Dorado 1 mm 18k",
+        "name":  "Corazón Oro Rosé 1 mm 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  1.8,
@@ -224,7 +224,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-dorado-14k",
-        "name":  "Corazón Dorado 14k",
+        "name":  "Corazón Oro Rosé 14k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  2.6,
@@ -234,7 +234,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-dorado-2-mm-18k",
-        "name":  "Corazón Dorado 2 mm 18k",
+        "name":  "Corazón Oro Rosé 2 mm 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  2,
@@ -244,7 +244,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-dorado-3mm-14k",
-        "name":  "Corazón Dorado 3 mm 14k",
+        "name":  "Corazón Oro Rosé 3 mm 14k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  2,
@@ -254,7 +254,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-grande-dorado",
-        "name":  "Corazón Grande Dorado",
+        "name":  "Corazón Grande Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  4.6,
@@ -264,7 +264,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-corazon-margen-dorado",
-        "name":  "Corazón Margen Dorado",
+        "name":  "Corazón Margen Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.5,
@@ -324,7 +324,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-cruz-dorada-14k",
-        "name":  "Cruz Dorada 14k",
+        "name":  "Cruz Oro Rosé 14k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.6,
@@ -334,7 +334,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-cruz-dorada-18k",
-        "name":  "Cruz Dorada 18k",
+        "name":  "Cruz Oro Rosé 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.6,
@@ -344,7 +344,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-cruz-dorada-cristo",
-        "name":  "Cruz Dorada Cristo",
+        "name":  "Cruz Oro Rosé Cristo",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  7.2,
@@ -354,7 +354,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-cruz-dorada-grande-curvo",
-        "name":  "Cruz Dorada Grande Curvo",
+        "name":  "Cruz Oro Rosé Grande Curvo",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  5.8,
@@ -384,7 +384,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-cruz-pequena-dorada-18k",
-        "name":  "Cruz Pequeña Dorada 18k",
+        "name":  "Cruz Pequeña Oro Rosé 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.3,
@@ -484,7 +484,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-gatito-en-flor-dorado-18k",
-        "name":  "Gatito en Flor Dorado 18k",
+        "name":  "Gatito en Flor Oro Rosé 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  5.8,
@@ -494,7 +494,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-luna-dorada-diamante",
-        "name":  "Luna Dorada Diamante",
+        "name":  "Luna Oro Rosé Diamante",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  4,
@@ -504,7 +504,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-luna-dorada-diamante-4-70",
-        "name":  "Luna Dorada Diamante",
+        "name":  "Luna Oro Rosé Diamante",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  4.7,
@@ -534,7 +534,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-mariposa-dorada",
-        "name":  "Mariposa Dorada",
+        "name":  "Mariposa Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  4.6,
@@ -614,7 +614,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-medalla-santo-cruz-cuadrado-dorado",
-        "name":  "Medalla Santo Cruz Cuadrado Dorado",
+        "name":  "Medalla Santo Cruz Cuadrado Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  5.8,
@@ -654,7 +654,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-medalla-virgen-con-nino-en-brazos-redondeado-dorado",
-        "name":  "Medalla Virgen con Niño en Brazos Redondeado Dorado",
+        "name":  "Medalla Virgen con Niño en Brazos Redondeado Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  4.2,
@@ -684,7 +684,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-medalla-virgen-dorada",
-        "name":  "Medalla Virgen Dorada",
+        "name":  "Medalla Virgen Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.4,
@@ -694,7 +694,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-medalla-virgen-dorada-circular",
-        "name":  "Medalla Virgen Dorada Circular",
+        "name":  "Medalla Virgen Oro Rosé Circular",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  5.8,
@@ -724,7 +724,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-medalla-virgen-redondo-dorado",
-        "name":  "Medalla Virgen Redondo Dorado",
+        "name":  "Medalla Virgen Redondo Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.6,
@@ -734,7 +734,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-nina-dorada-con-diamante",
-        "name":  "Niña Dorada con Diamante",
+        "name":  "Niña Oro Rosé con Diamante",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.5,
@@ -784,7 +784,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-oso-diamante-dorado",
-        "name":  "Oso Diamante Dorado",
+        "name":  "Oso Diamante Oro Rosé",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  12.2,
@@ -794,7 +794,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-perla-con-dorado-18k",
-        "name":  "Perla con Dorado 18k",
+        "name":  "Perla con Oro Rosé 18k",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.6,
@@ -814,7 +814,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-placa-dorada-corazon",
-        "name":  "Placa Dorada Corazón",
+        "name":  "Placa Oro Rosé Corazón",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3.6,
@@ -824,7 +824,7 @@ window.MATEO_PRODUCTS = [
     },
     {
         "id":  "dije-placa-dorada-redonda",
-        "name":  "Placa Dorada Redonda",
+        "name":  "Placa Oro Rosé Redonda",
         "category":  "dijes",
         "categoryLabel":  "Dijes",
         "price":  3,

@@ -61,32 +61,32 @@ Edita el archivo `assets/js/products.js`:
 | 10 | Cruz con Cristales 18k 6 cm | 6.60 | No | — | `assets/img/dijes/18k 6cm - 6.60.jpg` |
 | 11 | Árbol de Corazones | 7.20 | Sí | Más vendido | `assets/img/dijes/Arbol de Corazones 7.20.png` |
 | 12 | Árbol de Vida 18k | 7.80 | Sí | Más vendido | `assets/img/dijes/arbol de vida 18k - 7.80.jpg` |
-| 13 | Árbol Dorado con Diamantes | 6.80 | No | — | `assets/img/dijes/arbol dorado con diamantes - 6.80.jpg` |
-| 14 | Bola Dorada 18k | 3.40 | No | — | `assets/img/dijes/bola dorada 18k - 3.40.jpg` |
-| 15 | Bola Dorada 8 mm 14k | 3.00 | No | — | `assets/img/dijes/bola dorada 8 mm 14k - 3.00.jpg` |
-| 16 | Cara Virgen Dorado 18k | 5.80 | No | — | `assets/img/dijes/cara virgen dorado 18k -5.80.jpg` |
+| 13 | Árbol Oro Rosé con Diamantes | 6.80 | No | — | `assets/img/dijes/arbol dorado con diamantes - 6.80.jpg` |
+| 14 | Bola Oro Rosé 18k | 3.40 | No | — | `assets/img/dijes/bola dorada 18k - 3.40.jpg` |
+| 15 | Bola Oro Rosé 8 mm 14k | 3.00 | No | — | `assets/img/dijes/bola dorada 8 mm 14k - 3.00.jpg` |
+| 16 | Cara Virgen Oro Rosé 18k | 5.80 | No | — | `assets/img/dijes/cara virgen dorado 18k -5.80.jpg` |
 | 17 | Chihuahua | 9.90 | No | — | `assets/img/dijes/chihuahua - 9.90.jpg` |
 | 18 | Corazón 3 mm | 3.20 | No | — | `assets/img/dijes/corazon 3 mm - 3.20.jpg` |
 | 19 | Corazón 5 mm | 4.20 | No | — | `assets/img/dijes/corazon 5 mm - 4.20.jpg` |
-| 20 | Corazón Dorado 1 mm 14k | 1.80 | No | — | `assets/img/dijes/corazon dorado 1 mm 14k - 1.8.jpg` |
-| 21 | Corazón Dorado 1 mm 18k | 1.80 | No | — | `assets/img/dijes/corazon dorado 1 mm 18k -1.80.jpg` |
-| 22 | Corazón Dorado 14k | 2.60 | No | — | `assets/img/dijes/corazon dorado 14k - 2.60.jpg` |
-| 23 | Corazón Dorado 2 mm 18k | 2.00 | No | — | `assets/img/dijes/corazon dorado 2 mm 18k - 2.0.jpg` |
-| 24 | Corazón Dorado 3 mm 14k | 2.00 | No | — | `assets/img/dijes/corazon dorado 3mm 14k - 2.0.jpg` |
-| 25 | Corazón Grande Dorado | 4.60 | No | — | `assets/img/dijes/Corazon grande dorado - 4.60.jpg` |
-| 26 | Corazón Margen Dorado | 3.50 | No | — | `assets/img/dijes/corazon margen dorado - 3.50.jpg` |
+| 20 | Corazón Oro Rosé 1 mm 14k | 1.80 | No | — | `assets/img/dijes/corazon dorado 1 mm 14k - 1.8.jpg` |
+| 21 | Corazón Oro Rosé 1 mm 18k | 1.80 | No | — | `assets/img/dijes/corazon dorado 1 mm 18k -1.80.jpg` |
+| 22 | Corazón Oro Rosé 14k | 2.60 | No | — | `assets/img/dijes/corazon dorado 14k - 2.60.jpg` |
+| 23 | Corazón Oro Rosé 2 mm 18k | 2.00 | No | — | `assets/img/dijes/corazon dorado 2 mm 18k - 2.0.jpg` |
+| 24 | Corazón Oro Rosé 3 mm 14k | 2.00 | No | — | `assets/img/dijes/corazon dorado 3mm 14k - 2.0.jpg` |
+| 25 | Corazón Grande Oro Rosé | 4.60 | No | — | `assets/img/dijes/Corazon grande dorado - 4.60.jpg` |
+| 26 | Corazón Margen Oro Rosé | 3.50 | No | — | `assets/img/dijes/corazon margen dorado - 3.50.jpg` |
 | 27 | Corazón Plateado 1 mm | 2.00 | No | — | `assets/img/dijes/corazon plateado 1mm - 2.0.jpg` |
 | 28 | Corazón Plateado 2 mm | 2.00 | No | — | `assets/img/dijes/corazon plateado 2mm - 2.00.jpg` |
 | 29 | Corazón Plateado 4 mm | 2.20 | No | — | `assets/img/dijes/corazon plateado 4mm - 2.20.jpg` |
 | 30 | Corazón Plateado 8 mm | 2.60 | No | — | `assets/img/dijes/corazon plateado 8mm - 2.60.jpg` |
 | 31 | Cruz Cruz | 5.50 | No | — | `assets/img/dijes/cruz cruz - 5.50.jpg` |
-| 32 | Cruz Dorada 14k | 3.60 | No | — | `assets/img/dijes/cruz dorada 14k - 3.60.jpg` |
-| 33 | Cruz Dorada 18k | 3.60 | No | — | `assets/img/dijes/cruz dorada 18k - 3.60.jpg` |
-| 34 | Cruz Dorada Cristo | 7.20 | No | — | `assets/img/dijes/cruz dorada cristo - 7.20.jpg` |
-| 35 | Cruz Dorada Grande Curvo | 5.80 | No | — | `assets/img/dijes/cruz dorada grande curvo - 5.80.jpg` |
+| 32 | Cruz Oro Rosé 14k | 3.60 | No | — | `assets/img/dijes/cruz dorada 14k - 3.60.jpg` |
+| 33 | Cruz Oro Rosé 18k | 3.60 | No | — | `assets/img/dijes/cruz dorada 18k - 3.60.jpg` |
+| 34 | Cruz Oro Rosé Cristo | 7.20 | No | — | `assets/img/dijes/cruz dorada cristo - 7.20.jpg` |
+| 35 | Cruz Oro Rosé Grande Curvo | 5.80 | No | — | `assets/img/dijes/cruz dorada grande curvo - 5.80.jpg` |
 | 36 | Cruz Grande | 8.60 | No | — | `assets/img/dijes/cruz grande - 8.60.jpg` |
 | 37 | Cruz Lujo Diamante | 13.80 | Sí | Destacado | `assets/img/dijes/cruz lujo diamante - 13.80.jpg` |
-| 38 | Cruz Pequeña Dorada 18k | 3.30 | No | — | `assets/img/dijes/cruz pequeña dorada 18k - 3.30.jpg` |
+| 38 | Cruz Pequeña Oro Rosé 18k | 3.30 | No | — | `assets/img/dijes/cruz pequeña dorada 18k - 3.30.jpg` |
 | 39 | Cruz Pequeña Plateada | 3.60 | No | — | `assets/img/dijes/cruz pequeña plateada - 3.60.jpg` |
 | 40 | Diamante Negro | 3.10 | No | — | `assets/img/dijes/diamante negro - 3.10.jpg` |
 | 41 | Diamante Verde | 3.50 | No | — | `assets/img/dijes/diamante verde - 3.50.png` |
@@ -96,12 +96,12 @@ Edita el archivo `assets/js/products.js`:
 | 45 | Estrella 18k 5 mm | 3.00 | No | — | `assets/img/dijes/estrella 18k 5 mm - 3.0.jpg` |
 | 46 | Estrella con Diamantes | 3.80 | Sí | Destacado | `assets/img/dijes/estrella con diamantes - 3.80.jpg` |
 | 47 | Flor Multicolor | 4.20 | No | — | `assets/img/dijes/flor multicolor - 4.20.jpg` |
-| 48 | Gatito en Flor Dorado 18k | 5.80 | Sí | Nuevo | `assets/img/dijes/gatito en flor dorado 18k - 5.80.jpg` |
-| 49 | Luna Dorada Diamante | 4.00 | No | — | `assets/img/dijes/luna dorada diamante - 4.00.jpg` |
-| 50 | Luna Dorada Diamante | 4.70 | Sí | Más vendido | `assets/img/dijes/luna dorada diamante - 4.70.jpg` |
+| 48 | Gatito en Flor Oro Rosé 18k | 5.80 | Sí | Nuevo | `assets/img/dijes/gatito en flor dorado 18k - 5.80.jpg` |
+| 49 | Luna Oro Rosé Diamante | 4.00 | No | — | `assets/img/dijes/luna dorada diamante - 4.00.jpg` |
+| 50 | Luna Oro Rosé Diamante | 4.70 | Sí | Más vendido | `assets/img/dijes/luna dorada diamante - 4.70.jpg` |
 | 51 | Mamá e Hijo Corazón | 6.30 | Sí | Más vendido | `assets/img/dijes/mama e hijo corazon - 6.30.jpg` |
 | 52 | Mano Invertida | 3.80 | No | — | `assets/img/dijes/mano invertida - 3.80.jpg` |
-| 53 | Mariposa Dorada | 4.60 | Sí | Destacado | `assets/img/dijes/mariposa dorada - 4.60.jpg` |
+| 53 | Mariposa Oro Rosé | 4.60 | Sí | Destacado | `assets/img/dijes/mariposa dorada - 4.60.jpg` |
 | 54 | Mariquita | 3.60 | No | — | `assets/img/dijes/mariquita - 3.60.jpg` |
 | 55 | Maxicruz | 7.20 | No | — | `assets/img/dijes/maxicruz - 7.20.jpg` |
 | 56 | Medalla Asunción Virgen María | 3.90 | No | — | `assets/img/dijes/medalla asuncion virgen maria - 3.90.jpg` |
@@ -109,28 +109,28 @@ Edita el archivo `assets/js/products.js`:
 | 58 | Medalla Pequeña Virgen 18k | 3.00 | No | — | `assets/img/dijes/medalla pequeña virgen 18k- 3.0.jpg` |
 | 59 | Medalla Plateada | 3.60 | No | — | `assets/img/dijes/medalla plateada - 3.60.png` |
 | 60 | Medalla Santo 14k | 4.20 | No | — | `assets/img/dijes/medalla santo 14 k - 4.20.jpg` |
-| 61 | Medalla Santo Cruz Cuadrado Dorado | 5.80 | No | — | `assets/img/dijes/medalla santo cruz cuadrado dorado - 5.80.png` |
+| 61 | Medalla Santo Cruz Cuadrado Oro Rosé | 5.80 | No | — | `assets/img/dijes/medalla santo cruz cuadrado dorado - 5.80.png` |
 | 62 | Medalla Santo Destello | 4.80 | No | — | `assets/img/dijes/medalla santo destello - 4.80.jpg` |
 | 63 | Medalla Santo Plateado | 4.20 | No | — | `assets/img/dijes/medalla santo plateado - 4.20.jpg` |
 | 64 | Medalla Virgen | 4.20 | No | — | `assets/img/dijes/medalla virgen - 4.20.jpg` |
-| 65 | Medalla Virgen con Niño en Brazos Redondeado Dorado | 4.20 | No | — | `assets/img/dijes/medalla Virgen con niño en brazos redondeado dorado - 4.20.jpg` |
+| 65 | Medalla Virgen con Niño en Brazos Redondeado Oro Rosé | 4.20 | No | — | `assets/img/dijes/medalla Virgen con niño en brazos redondeado dorado - 4.20.jpg` |
 | 66 | Medalla Virgen Corazón 18k | 3.60 | No | — | `assets/img/dijes/medalla virgen corazon 18k - 3.60.jpg` |
 | 67 | Medalla Virgen Cuadrado Plata | 4.20 | No | — | `assets/img/dijes/medalla virgen cuadrado plata - 4.20.jpg` |
-| 68 | Medalla Virgen Dorada | 3.40 | No | — | `assets/img/dijes/medalla virgen dorada - 3.40.jpg` |
-| 69 | Medalla Virgen Dorada Circular | 5.80 | No | — | `assets/img/dijes/medalla virgen dorada circular - 5.80.jpg` |
+| 68 | Medalla Virgen Oro Rosé | 3.40 | No | — | `assets/img/dijes/medalla virgen dorada - 3.40.jpg` |
+| 69 | Medalla Virgen Oro Rosé Circular | 5.80 | No | — | `assets/img/dijes/medalla virgen dorada circular - 5.80.jpg` |
 | 70 | Medalla Virgen María | 3.90 | No | — | `assets/img/dijes/medalla virgen maria - 3.90.jpg` |
 | 71 | Medalla Virgen Plateada | 3.60 | No | — | `assets/img/dijes/medalla virgen plateada - 3.60.jpg` |
-| 72 | Medalla Virgen Redondo Dorado | 3.60 | No | — | `assets/img/dijes/medalla virgen redondo dorado - 3.60.jpg` |
-| 73 | Niña Dorada con Diamante | 3.50 | No | — | `assets/img/dijes/niña dorada con diamante - 3.50.jpg` |
+| 72 | Medalla Virgen Redondo Oro Rosé | 3.60 | No | — | `assets/img/dijes/medalla virgen redondo dorado - 3.60.jpg` |
+| 73 | Niña Oro Rosé con Diamante | 3.50 | No | — | `assets/img/dijes/niña dorada con diamante - 3.50.jpg` |
 | 74 | Niño 3 mm 18k | 4.00 | No | — | `assets/img/dijes/niño 3 mm 18k - 4.0.jpg` |
 | 75 | Niño 5 mm 18k | 3.20 | No | — | `assets/img/dijes/niño 5mm 18k - 3.20.jpg` |
 | 76 | Niño Grande 7 mm | 5.80 | No | — | `assets/img/dijes/niño grande 7 mm - 5.80.jpg` |
 | 77 | Niño Plateado | 3.20 | No | — | `assets/img/dijes/niño plateado - 3.20.jpg` |
-| 78 | Oso Diamante Dorado | 12.20 | Sí | Nuevo | `assets/img/dijes/oso diamante dorado - 12.20.jpg` |
-| 79 | Perla con Dorado 18k | 3.60 | No | — | `assets/img/dijes/perla con dorado 18k - 3.60.jpg` |
+| 78 | Oso Diamante Oro Rosé | 12.20 | Sí | Nuevo | `assets/img/dijes/oso diamante dorado - 12.20.jpg` |
+| 79 | Perla con Oro Rosé 18k | 3.60 | No | — | `assets/img/dijes/perla con dorado 18k - 3.60.jpg` |
 | 80 | Perla con Plateado | 3.40 | No | — | `assets/img/dijes/perla con plateado - 3.40.jpg` |
-| 81 | Placa Dorada Corazón | 3.60 | No | — | `assets/img/dijes/placa dorada corazon - 3.60.jpg` |
-| 82 | Placa Dorada Redonda | 3.00 | No | — | `assets/img/dijes/placa dorada redonda - 3.00.jpg` |
+| 81 | Placa Oro Rosé Corazón | 3.60 | No | — | `assets/img/dijes/placa dorada corazon - 3.60.jpg` |
+| 82 | Placa Oro Rosé Redonda | 3.00 | No | — | `assets/img/dijes/placa dorada redonda - 3.00.jpg` |
 | 83 | Placa Plateada Circular | 3.00 | No | — | `assets/img/dijes/placa plateada circular - 3.0.jpg` |
 | 84 | Tulipán Amarillo | 7.80 | Sí | Nuevo | `assets/img/dijes/tulipan amarillo - 7.80.jpg` |
 
