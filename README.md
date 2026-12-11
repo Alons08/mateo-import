@@ -361,3 +361,29 @@ Edita el archivo `assets/js/products.js`:
 | 50 | Collar Cadena Argolla Gruesa 60 cm | 24.90 | Sí | Destacado | `assets/img/cadenas/Collar cadena argolla gruesa 60 cm - 24.90.jpg` |
 | 51 | Collar Cadena Argolla Plana 18k 60 cm | 24.90 | Sí | Más vendido | `assets/img/cadenas/Collar cadena argolla plana 18k 60 cm - 24.90.jpg` |
 | 52 | Collar Cadena Argolla Menuda 45 cm | 7.80 | No | — | `assets/img/cadenas/Collar cadena argolla menuda 45 cm - 7.80.jpg` |
+
+---
+
+## SEO Técnico Aplicado (Guía reutilizable para sitios estáticos)
+
+1. **`robots.txt` en la raíz del proyecto:**
+   - Permite el rastreo de buscadores (`User-agent: *` / `Allow: /`) e indica la URL exacta del `sitemap.xml`.
+2. **`sitemap.xml` en la raíz del proyecto:**
+   - Lista todas las páginas públicas con `<loc>`, `<lastmod>`, `<changefreq>` y `<priority>` para facilitar la indexación en Google.
+3. **Títulos (`<title>`) y descripciones (`<meta name="description">`) optimizados por página:**
+   - Únicos en cada archivo `.html`, incluyendo palabras clave de búsqueda real del negocio y ubicación geográfica (ciudad/país).
+4. **Etiquetas de indexación y URL canónica en cada página:**
+   - `<meta name="robots" content="index, follow" />`
+   - `<meta name="theme-color" content="#FAF8F6" />`
+   - `<link rel="canonical" href="https://tu-dominio.com/pagina.html" />` para evitar contenido duplicado (por ejemplo, `/` vs `/index.html` o parámetros `?categoria=...`).
+5. **Open Graph (`og:*`) y Twitter Cards en cada página:**
+   - `og:type`, `og:site_name`, `og:locale` (`es_PE`), `og:url`, `og:title`, `og:description`, `og:image`, `og:image:alt` y `twitter:card` (`summary_large_image`).
+   - Garantiza que al compartir el enlace por WhatsApp, Facebook, Instagram o X aparezca una tarjeta con foto, título y descripción.
+6. **Datos estructurados `Schema.org` (`application/ld+json`) en `index.html`:**
+   - Tipo `JewelryStore` (o `LocalBusiness` / `Store` según el rubro) con nombre, dominio, logo, imagen, teléfono, moneda, área atendida y direcciones físicas exactas para potenciar el SEO local.
+7. **Google Analytics / Etiqueta de Google:**
+   - Colocada justo después de la apertura de `<head>` en todas las páginas HTML.
+8. **Verificación externa (gratuita):**
+   - **Google Search Console:** verificar propiedad (archivo HTML o DNS) y enviar `sitemap.xml`.
+   - **Google Business Profile (Google Maps):** vincular la ficha de las tiendas físicas a la web.
+
